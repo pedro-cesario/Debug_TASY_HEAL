@@ -1,0 +1,6 @@
+{
+  "name": "Debug_TASY HEAL",
+  "description": "Debugger profundo e analisador causal para o Philips Tasy HML com captura ao vivo, rastreamento Oracle, inspecao PL/SQL, matriz de regras e comparacao causal A vs B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

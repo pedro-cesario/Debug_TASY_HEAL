@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --bg-canvas: #f3f6fb;
+    --bg-surface: #ffffff;
+    --bg-elevated: #e9eff8;
+    --bg-inset: #f8fafd;
+    --bg-header: #ffffff;
+    --border-hairline: #d4dfee;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --scroll-track: #edf2f9;
+    --scroll-thumb: #c2d1e5;
+    --scroll-thumb-hover: #9fb4d1;
+    --rf-bg: #f4f7fc;
+    --rf-grid: #d4dfee;
+    --rf-mask: rgba(243, 246, 251, 0.78);
+  }
+
+  .dark {
+    color-scheme: dark;
+    --bg-canvas: #090f1a;
+    --bg-surface: #111a2b;
+    --bg-elevated: #162238;
+    --bg-inset: #090f1a;
+    --bg-header: #0b1220;
+    --border-hairline: #1e2d47;
+    --text-primary: #e6edf7;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --scroll-track: #0b1322;
+    --scroll-thumb: #1e2d47;
+    --scroll-thumb-hover: #2c4166;
+    --rf-bg: #090f1a;
+    --rf-grid: #1e2d47;
+    --rf-mask: rgba(9, 15, 26, 0.78);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+.react-flow__background {
+  background-color: var(--rf-bg);
+}
+
+.react-flow__controls {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.react-flow__controls-button {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-hairline);
+  color: var(--text-secondary);
+  fill: var(--text-secondary);
+}
+
+.react-flow__controls-button:hover {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
+.react-flow__minimap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+}
